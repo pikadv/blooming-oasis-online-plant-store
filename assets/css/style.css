@@ -1,0 +1,11 @@
+body{font-family:Arial,Helvetica,sans-serif}
+.navbar .nav-link{color:#fff}
+.navbar .nav-link:hover,.navbar .nav-link.active{color:#ffd966;text-decoration:underline}
+.page-title{background:#eef4ee;padding:28px 0;margin-bottom:24px}
+.card-img-top{height:200px;object-fit:cover}
+.collage-img{height:180px;width:100%;object-fit:cover}
+.team-list{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}
+.team-list li{background:#f2f8f2;border:2px solid #b9d8b9;border-radius:16px;padding:20px;text-align:center;transition:.2s}
+.team-list li:hover{background:#e2f2e2;border-color:#198754}
+.team-list img{width:96px;height:96px;border-radius:50%;object-fit:cover}
+footer{background:#212529;color:#fff;padding:18px 0;margin-top:36px}
