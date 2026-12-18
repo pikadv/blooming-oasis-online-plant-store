@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blooming Oasis - Online Plant Store</title>
+<meta name="description" content="Blooming Oasis online plant store, houseplants, plant care guides">
+<meta name="keywords" content="Blooming Oasis online plant store, houseplants, plant care guides">
+<link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container-fluid">
+<a class="navbar-brand" href="index.html">Blooming Oasis</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="product.html">Product</a></li><li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li><li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li></ul></div>
+</div>
+</nav>
+<div class="page-title"><div class="container"><h1>Blooming Oasis</h1><p class="mb-0">Healthy houseplants, delivered with care in Bangladesh.</p></div></div>
+<div class="container">
+<div class="row g-2">
+<div class="col-4"><img class="collage-img rounded" src="assets/images/monstera.jpg" alt="Monstera plant"></div>
+<div class="col-4"><img class="collage-img rounded" src="assets/images/fern.jpg" alt="Boston Fern"></div>
+<div class="col-4"><img class="collage-img rounded" src="assets/images/echeveria.jpg" alt="Echeveria succulent"></div>
+</div>
+<h2 class="mt-4">Plant Matchmaker Quiz</h2>
+<form id="quizForm">
+<p class="mb-1"><strong>How much sunlight does your room get?</strong></p>
+<div class="form-check"><input class="form-check-input" type="radio" name="sunlight" value="bright" id="sunBright">
+<label class="form-check-label" for="sunBright">Bright light</label></div>
+<div class="form-check"><input class="form-check-input" type="radio" name="sunlight" value="low" id="sunLow">
+<label class="form-check-label" for="sunLow">Low light</label></div>
+<p class="mb-1 mt-3"><strong>How much care can you give?</strong></p>
+<div class="form-check"><input class="form-check-input" type="radio" name="care" value="easy" id="careEasy">
+<label class="form-check-label" for="careEasy">Easy care</label></div>
+<div class="form-check"><input class="form-check-input" type="radio" name="care" value="medium" id="careMedium">
+<label class="form-check-label" for="careMedium">Medium care</label></div>
+<p class="mb-1 mt-3"><strong>Do you have cats or dogs at home?</strong></p>
+<div class="form-check"><input class="form-check-input" type="radio" name="pets" value="yes" id="petsYes">
+<label class="form-check-label" for="petsYes">Yes, pet friendly only</label></div>
+<div class="form-check"><input class="form-check-input" type="radio" name="pets" value="no" id="petsNo">
+<label class="form-check-label" for="petsNo">No pets</label></div>
+<button class="btn btn-success mt-3" type="submit">Find My Plant</button>
+<div id="quizResult"></div>
+</form>
+<h2 class="mt-4">Popular Houseplants</h2>
+<div class="row g-3"><div class="col-md-4"><div class="card h-100">
+<img class="card-img-top" src="assets/images/monstera.jpg" alt="Monstera Deliciosa">
+<div class="card-body"><h3 class="h5">Monstera Deliciosa</h3><p>Bright indirect light - Medium care</p><p><strong>BDT 1,450</strong></p>
+<button class="btn btn-success me-2" data-add-cart="Monstera Deliciosa" data-price="1450">Add to Cart</button>
+<a class="btn btn-outline-success" href="product.html">Details</a></div></div></div><div class="col-md-4"><div class="card h-100">
+<img class="card-img-top" src="assets/images/pothos.jpg" alt="Golden Pothos">
+<div class="card-body"><h3 class="h5">Golden Pothos</h3><p>Low light - Easy care</p><p><strong>BDT 450</strong></p>
+<button class="btn btn-success me-2" data-add-cart="Golden Pothos" data-price="450">Add to Cart</button>
+<a class="btn btn-outline-success" href="product.html">Details</a></div></div></div><div class="col-md-4"><div class="card h-100">
+<img class="card-img-top" src="assets/images/fern.jpg" alt="Boston Fern">
+<div class="card-body"><h3 class="h5">Boston Fern</h3><p>Low light - Pet friendly</p><p><strong>BDT 650</strong></p>
+<button class="btn btn-success me-2" data-add-cart="Boston Fern" data-price="650">Add to Cart</button>
+<a class="btn btn-outline-success" href="product.html">Details</a></div></div></div><div class="col-md-4"><div class="card h-100">
+<img class="card-img-top" src="assets/images/spider-plant.jpg" alt="Spider Plant">
+<div class="card-body"><h3 class="h5">Spider Plant</h3><p>Bright light - Easy care - Pet friendly</p><p><strong>BDT 400</strong></p>
+<button class="btn btn-success me-2" data-add-cart="Spider Plant" data-price="400">Add to Cart</button>
+<a class="btn btn-outline-success" href="product.html">Details</a></div></div></div><div class="col-md-4"><div class="card h-100">
+<img class="card-img-top" src="assets/images/echeveria.jpg" alt="Echeveria Succulent">
+<div class="card-body"><h3 class="h5">Echeveria Succulent</h3><p>Bright light - Easy care - Pet friendly</p><p><strong>BDT 350</strong></p>
+<button class="btn btn-success me-2" data-add-cart="Echeveria Succulent" data-price="350">Add to Cart</button>
+<a class="btn btn-outline-success" href="product.html">Details</a></div></div></div><div class="col-md-4"><div class="card h-100">
+<img class="card-img-top" src="assets/images/aloe-vera.jpg" alt="Aloe Vera">
+<div class="card-body"><h3 class="h5">Aloe Vera</h3><p>Bright light - Easy care</p><p><strong>BDT 500</strong></p>
+<button class="btn btn-success me-2" data-add-cart="Aloe Vera" data-price="500">Add to Cart</button>
+<a class="btn btn-outline-success" href="product.html">Details</a></div></div></div></div>
+<div id="cartMessage"></div>
+<h2 class="mt-4">Curated Collections</h2>
+<ul class="list-group">
+<li class="list-group-item d-flex justify-content-between align-items-center">Safe for Cats and Dogs Set - BDT 1,400
+<button class="btn btn-sm btn-success" data-add-cart="Safe for Cats and Dogs Set" data-price="1400">Add to Cart</button></li>
+<li class="list-group-item d-flex justify-content-between align-items-center">Windowsill Trio - BDT 1,150
+<button class="btn btn-sm btn-success" data-add-cart="Windowsill Trio" data-price="1150">Add to Cart</button></li>
+<li class="list-group-item d-flex justify-content-between align-items-center">Shady Corner Collection - BDT 1,600
+<button class="btn btn-sm btn-success" data-add-cart="Shady Corner Collection" data-price="1600">Add to Cart</button></li>
+</ul>
+<h2 class="mt-4">Plant Care Guides</h2>
+<ul class="list-group">
+<li class="list-group-item"><strong>Watering:</strong> water when the top soil feels dry.</li>
+<li class="list-group-item"><strong>Light:</strong> bright, indirect light suits most houseplants.</li>
+<li class="list-group-item"><strong>Repotting:</strong> move to a slightly bigger pot in spring.</li>
+<li class="list-group-item">More advice: <a href="https://www.rhs.org.uk/plants/houseplants" target="_blank" rel="noopener">RHS houseplant advice</a></li>
+</ul>
+<h2 class="mt-4">About Blooming Oasis</h2>
+<p>Blooming Oasis brings nature indoors with healthy houseplants, honest care advice and eco-friendly packaging. <a href="about.html">Read our story</a>.</p>
+</div>
+<footer><div class="container d-flex flex-wrap justify-content-between gap-2">
+<span>Blooming Oasis - Prepared by Tajbiul Azim, REG-ICT-WDF-L3-000001</span><span id="liveDateTime"></span>
+</div></footer>
+<script src="assets/vendor/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

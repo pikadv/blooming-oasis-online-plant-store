@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact Us - Blooming Oasis</title>
+<meta name="description" content="Blooming Oasis online plant store, houseplants, plant care guides">
+<meta name="keywords" content="Blooming Oasis online plant store, houseplants, plant care guides">
+<link rel="stylesheet" href="assets/vendor/bootstrap.min.css">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container-fluid">
+<a class="navbar-brand" href="index.html">Blooming Oasis</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+<div class="collapse navbar-collapse" id="mainNav"><ul class="navbar-nav ms-auto"><li class="nav-item"><a class="nav-link" href="index.html">Home</a></li><li class="nav-item"><a class="nav-link" href="product.html">Product</a></li><li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li><li class="nav-item"><a class="nav-link active" href="contact.html">Contact Us</a></li></ul></div>
+</div>
+</nav>
+<div class="page-title"><div class="container"><h1>Contact Us</h1></div></div>
+<div class="container"><div class="row g-4">
+<div class="col-md-6">
+<h2 class="h4">Live Chat with a Plant Specialist</h2>
+<div id="chatBox" class="border rounded p-3 mb-3">
+<p class="mb-0"><strong>Plant Specialist:</strong> Hello. Ask me about watering, light, pets or repotting.</p>
+</div>
+<form id="chatForm" class="d-flex gap-2">
+<input class="form-control" id="chatInput" placeholder="Type your plant care question" aria-label="Chat message">
+<button class="btn btn-success" type="submit">Send</button>
+</form>
+<h2 class="h4 mt-4">Email and Address</h2>
+<p>Email: <a href="mailto:hello@bloomingoasis.example">hello@bloomingoasis.example</a><br>
+Phone: +880 1700-000000<br>Store: Kushtia, Bangladesh</p>
+<h2 class="h4 mt-4">Follow Us</h2>
+<p>Plant care tips and behind-the-scenes glimpses from the nursery:</p>
+<p><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a> -
+<a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a> -
+<a href="https://www.youtube.com/" target="_blank" rel="noopener">YouTube</a></p>
+</div>
+<div class="col-md-6">
+<h2 class="h4">Contact Form</h2>
+<form id="contactForm" data-validate novalidate>
+<div class="mb-3"><label class="form-label" for="name">Name</label>
+<input class="form-control" id="name" required><div class="invalid-feedback">Please enter your name.</div></div>
+<div class="mb-3"><label class="form-label" for="email">Email</label>
+<input class="form-control" id="email" type="email" required><div class="invalid-feedback">Please enter a valid email.</div></div>
+<div class="mb-3"><label class="form-label" for="subject">Subject</label>
+<input class="form-control" id="subject" required><div class="invalid-feedback">Please enter a subject.</div></div>
+<div class="mb-3"><label class="form-label" for="message">Message</label>
+<textarea class="form-control" id="message" rows="4" required></textarea><div class="invalid-feedback">Please enter a message.</div></div>
+<button class="btn btn-success" type="submit">Send Message</button>
+<div class="form-message"></div>
+</form>
+</div></div></div>
+<dialog id="confirmDialog" class="rounded border-0 p-4">
+<h2 class="h5">Message Sent</h2>
+<p>Thank you for contacting Blooming Oasis. We will reply to your email soon.</p>
+<form method="dialog"><button class="btn btn-success">Close</button></form>
+</dialog>
+<footer><div class="container d-flex flex-wrap justify-content-between gap-2">
+<span>Blooming Oasis - Prepared by Tajbiul Azim, REG-ICT-WDF-L3-000001</span><span id="liveDateTime"></span>
+</div></footer>
+<script src="assets/vendor/bootstrap.bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
